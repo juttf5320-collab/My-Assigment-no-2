@@ -1,0 +1,38 @@
+body {
+  font-family: serif;
+  margin: 20px;
+}
+
+.row {
+  display: flex;
+  height: 40px;
+}
+
+.red { background: red; }
+.blue { background: blue; }
+.green { background: green; }
+.orange { background: orange; }
+
+.big { flex: 1; }
+.small { width: 40px; }
+.thin { width: 10px; }
+
+.center {
+  position: relative;
+}
+
+.square {
+  background: red;
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.stripes {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
